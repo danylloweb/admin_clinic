@@ -12,7 +12,7 @@ class Kernel extends ConsoleKernel
      */
     protected function schedule(Schedule $schedule): void
     {
-        $schedule->command('message-confirmation:run')->dailyAt('06:30');
+        $schedule->command('message-confirmation:run')->dailyAt('06:45');
 //        $schedule->command('patient-photos:update')->dailyAt('12:37');
         $schedule->command('backup:database')->daily()->at('02:00');
 //        $schedule->command('patient-photos:update')->saturdays()->at('05:00');
